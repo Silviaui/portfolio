@@ -1,144 +1,126 @@
 
-# Google Cloud Platform (GCP) - Linux VM Deployment
+# Google Cloud Infrastructure & Linux VM Deployment
 
-**Author:** Silvia Luyayi  
-**Role:** DevOps Engineer  
-**Cloud Platform:** Google Cloud Platform  
-**Project Type:** Cloud Infrastructure Deployment
+## Project Overview
 
----
-
-## 1. Project Overview
-
-This project demonstrates hands-on practical experience
-in provisioning, configuring and managing Linux virtual
-machines using Google Cloud Platform.
+This project demonstrates practical experience with
+Google Cloud Platform (GCP), cloud infrastructure
+provisioning and Linux server administration.
 
 The objective was to establish a cloud environment,
-deploy an Ubuntu Linux virtual machine, configure secure
-administrative access and validate server functionality.
+provision an Ubuntu Linux virtual machine and access
+the server remotely using SSH.
 
-## 2. Project Objectives
+## Project Objectives
 
-- Set up a Google Cloud environment.
-- Configure Google Compute Engine.
-- Provision an Ubuntu Linux virtual machine.
+- Understand Google Cloud Platform infrastructure.
+- Set up a cloud project environment.
+- Provision a virtual machine using Compute Engine.
+- Deploy an Ubuntu Linux environment.
 - Establish secure SSH connectivity.
-- Understand cloud resource and access management.
-- Perform basic Linux server administration.
-- Validate the deployed infrastructure.
+- Understand cloud resource administration.
+- Develop practical cloud engineering skills.
 
-## 3. Technologies and Tools
+## Technologies & Tools
 
-| Technology | Purpose |
-|---|---|
-| Google Cloud Platform | Cloud infrastructure |
-| Compute Engine | Virtual machine hosting |
-| Ubuntu Linux | Server operating system |
-| SSH | Remote server access |
-| Cloud IAM | Identity and access management |
-| GitHub | Project documentation and version control |
+- Google Cloud Platform
+- Google Compute Engine
+- Ubuntu Linux
+- Secure Shell (SSH)
+- Google Cloud IAM
+- Git and GitHub
 
-## 4. Implementation
+## Implementation & Responsibilities
 
-### 4.1 Cloud Environment Setup
+### 1. Cloud Environment Setup
 
-Prepared a Google Cloud project and configured the
-environment for virtual machine deployment.
+- Accessed the Google Cloud Platform environment.
+- Worked with cloud project configuration.
+- Explored cloud infrastructure resources.
+- Prepared the environment for VM deployment.
 
-### 4.2 Virtual Machine Provisioning
+### 2. Virtual Machine Provisioning
 
-Used Google Compute Engine to provision an Ubuntu
-Linux virtual machine.
+- Used Google Compute Engine to create a virtual machine.
+- Selected Ubuntu Linux as the operating system.
+- Configured the VM using the available deployment options.
+- Verified the provisioned VM.
 
-### 4.3 Server Access
+### 3. Linux Server Administration
 
-Established administrative access through Google
-Cloud browser-based SSH.
+- Accessed the Linux virtual machine.
+- Established SSH connectivity.
+- Worked with the remote Linux environment.
+- Practiced basic server administration.
 
-### 4.4 Linux Administration
+### 4. Cloud Access & Security
 
-Performed basic Linux system verification and
-administration using terminal commands.
+- Explored Google Cloud IAM concepts.
+- Worked with cloud access and permissions.
+- Learned the importance of secure remote access.
 
-### 4.5 Infrastructure Validation
+## Project Architecture
 
-Verified server availability and inspected operating
-system and system information.
-
-Commands used:
-
-```bash
-hostname
-whoami
-uname -a
-```
-
-## 5. Project Architecture
-
-```text
+User / Administrator
+        |
+        v
 Google Cloud Platform
         |
+        v
+Google Compute Engine
         |
-   Cloud Project
+        v
+Ubuntu Linux Virtual Machine
         |
-        |
-  Compute Engine
-        |
-        |
-   Ubuntu VM
-        |
-        |
-  Browser-based SSH
-        |
-        |
- Linux Administration
-        |
-        |
- Infrastructure Validation
-```
+        v
+SSH Remote Access
 
-## 6. Screenshots and Evidence
+## Skills Demonstrated
 
-Project screenshots will be maintained in the
-`screenshots/` directory.
-
-| Screenshot | Description |
-|---|---|
-| vm-instances.jpg | Running VM instance |
-| vm-configuration.jpg | VM configuration |
-| ssh-connection.jpg | SSH connection |
-| linux-commands.jpg | Linux terminal verification |
-
-## 7. Skills Demonstrated
-
-- Google Cloud Platform fundamentals
-- Cloud infrastructure provisioning
-- Virtual machine management
+- Cloud infrastructure fundamentals
+- Google Cloud resource provisioning
 - Linux administration
+- Virtual machine deployment
 - SSH connectivity
-- Cloud resource configuration
+- Cloud environment management
 - Technical documentation
-- Infrastructure troubleshooting
 
-## 8. Project Outcome
+## DevOps Responsibilities & Further Development
 
-Documented a Google Cloud infrastructure deployment
-workflow covering cloud environment preparation,
-Linux virtual machine provisioning, server access
-and infrastructure validation.
+The following are additional areas of DevOps practice
+and development:
 
-## 9. Future Improvements
+- Infrastructure as Code using Terraform.
+- Cloud networking and VPC configuration.
+- Firewall and network security management.
+- Automation using Bash and Python.
+- CI/CD pipeline development.
+- Docker containerization.
+- Kubernetes orchestration.
+- Infrastructure monitoring and logging.
+- Cloud resource optimization.
+- Deployment automation.
 
-- Automate infrastructure provisioning using Terraform.
-- Implement CI/CD workflows.
-- Containerize an application using Docker.
-- Introduce monitoring and logging.
-- Improve infrastructure automation.
+These areas form my ongoing technical development
+roadmap and are not all claimed as completed
+implementations in this project.
 
----
+## Project Outcome
 
-**GitHub:** https://github.com/Silviaui  
-**Portfolio:** https://silviaui.github.io/portfolio/  
-**LinkedIn:** https://www.linkedin.com/in/silvia-luyayi/  
-**Email:** luyayi204@gmail.com
+Successfully created an Ubuntu Linux virtual machine
+using Google Compute Engine and established SSH
+connectivity to the server.
+
+This project provided practical exposure to Google
+Cloud infrastructure, virtual machine provisioning
+and Linux server administration.
+
+## Repository
+
+https://github.com/Silviaui/portfolio
+
+## Author
+
+Silvia Luyayi
+
+Cloud & DevOps Engineering Portfolio
