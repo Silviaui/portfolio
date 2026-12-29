@@ -1,205 +1,490 @@
-index.html
+ 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Silvia Lisuza - DevOps Engineer specializing in Google Cloud Platform, Linux and cloud infrastructure.">
-  <title>Silvia Lisuza | DevOps Engineer</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #0b1120;
-      color: #e5e7eb;
-      line-height: 1.7;
-    }
-    header {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #111827;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .logo { color: #38bdf8; font-size: 22px; font-weight: bold; }
-    nav a {
-      color: #e5e7eb;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 14px;
-    }
-    nav a:hover { color: #38bdf8; }
-    section { padding: 75px 10%; }
-    .hero {
-      min-height: 480px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: linear-gradient(120deg, #111827, #172554);
-    }
-    .hero h1 { font-size: clamp(36px, 6vw, 58px); margin: 12px 0; }
-    .hero h1 span { color: #38bdf8; }
-    .tag { color: #38bdf8; font-weight: bold; }
-    .hero p { max-width: 650px; color: #cbd5e1; }
-    .btn {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 12px 23px;
-      background: #0284c7;
-      color: white;
-      text-decoration: none;
-      border-radius: 6px;
-      width: fit-content;
-    }
-    h2 { color: #38bdf8; margin-bottom: 25px; font-size: 30px; }
-    .muted { color: #cbd5e1; max-width: 800px; }
-    .skills, .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: #172033;
-      border: 1px solid #26364d;
-      border-radius: 10px;
-      padding: 22px;
-    }
-    .card h3 { color: #7dd3fc; margin-bottom: 10px; }
-    .card p { color: #cbd5e1; font-size: 14px; }
-    .skill {
-      display: inline-block;
-      background: #1e293b;
-      color: #bae6fd;
-      padding: 8px 13px;
-      margin: 5px;
-      border-radius: 5px;
-      font-size: 14px;
-    }
-    footer {
-      text-align: center;
-      padding: 30px;
-      background: #111827;
-      color: #94a3b8;
-    }
-    @media(max-width: 650px) {
-      header { flex-direction: column; gap: 12px; }
-      nav a { margin: 0 7px; }
-      section { padding: 55px 7%; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Silvia Luyayi | DevOps Engineer</title>
+
+<meta name="description" content="Silvia Luyayi - DevOps Engineer specializing in Google Cloud Platform, Linux, cloud infrastructure and DevOps technologies.">
+
+<style>
+:root {
+  --bg: #08111f;
+  --panel: #111e30;
+  --cyan: #38bdf8;
+  --blue: #2563eb;
+  --text: #f1f5f9;
+  --muted: #a5b4c7;
+  --border: #26364c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a { text-decoration: none; }
+
+header {
+  background: #0c1728;
+  border-bottom: 1px solid var(--border);
+  padding: 18px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: var(--cyan);
+}
+
+nav {
+  display: flex;
+  gap: 23px;
+}
+
+nav a {
+  color: var(--text);
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--cyan); }
+
+section {
+  padding: 80px 10%;
+}
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  background:
+    radial-gradient(circle at 80% 20%, #12345a 0%, transparent 40%),
+    var(--bg);
+}
+
+.hero-content { flex: 1; }
+
+.eyebrow {
+  color: var(--cyan);
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+h1 span { color: var(--cyan); }
+
+.hero h3 {
+  font-size: 21px;
+  margin-bottom: 18px;
+  color: #cbd5e1;
+}
+
+.hero p, .muted {
+  color: var(--muted);
+  max-width: 680px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.btn {
+  padding: 12px 21px;
+  background: var(--blue);
+  color: white;
+  border-radius: 7px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn-outline {
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+  padding: 11px 20px;
+  border-radius: 7px;
+}
+
+.profile {
+  width: 255px;
+  height: 255px;
+  border-radius: 50%;
+  border: 4px solid var(--cyan);
+  object-fit: cover;
+  background: var(--panel);
+}
+
+h2 {
+  color: var(--cyan);
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.panel h3 {
+  color: #7dd3fc;
+  margin-bottom: 12px;
+}
+
+.panel p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tag {
+  display: inline-block;
+  background: #1d3048;
+  color: #bae6fd;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  margin: 5px 3px;
+}
+
+.project-label {
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.contact-links a {
+  color: var(--cyan);
+  border: 1px solid var(--border);
+  padding: 12px 17px;
+  border-radius: 7px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0c1728;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+
+@media(max-width: 750px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 55px;
+  }
+
+  .hero p { margin: auto; }
+
+  .actions { justify-content: center; }
+
+  .profile {
+    width: 190px;
+    height: 190px;
+  }
+
+  section { padding: 60px 7%; }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">Silvia Lisuza.</div>
+  <div class="logo">Silvia Luyayi.</div>
+
   <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <section class="hero">
-  <p class="tag">CLOUD • DEVOPS • INFRASTRUCTURE</p>
-  <h1>Hello, I'm <span>Silvia Lisuza</span></h1>
-  <h3>DevOps Engineer | Google Cloud Platform</h3>
-  <p>
-    I work with cloud infrastructure, Google Cloud Platform,
-    virtual machines, Linux administration and cloud environment
-    configuration. I enjoy building reliable and scalable
-    technology solutions.
-  </p>
-  <a href="#projects" class="btn">Explore My Projects</a>
+
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      CLOUD ENGINEERING | DEVOPS | INFRASTRUCTURE
+    </div>
+
+    <h1>Hello, I'm <span>Silvia Luyayi</span></h1>
+
+    <h3>DevOps Engineer | Google Cloud Platform</h3>
+
+    <p>
+      I am a DevOps and Cloud Infrastructure professional
+      with two years of hands-on practical experience in
+      cloud environment setup, Google Cloud Platform,
+      virtual machine provisioning and infrastructure
+      management.
+
+      I am passionate about building reliable cloud
+      environments and continuously developing my
+      technical skills.
+    </p>
+
+    <div class="actions">
+      <a href="#projects" class="btn">Explore Projects</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+
+  </div>
+
+  <!-- Add your photo as profile.jpg in this repository -->
+  <img
+    src="profile.jpg"
+    alt="Silvia Luyayi professional profile photo"
+    class="profile"
+  >
+
 </section>
 
 <section id="about">
+
   <h2>About Me</h2>
+
   <p class="muted">
-    I am a DevOps and Cloud Infrastructure enthusiast with
-    practical experience in cloud environment setup, Google Cloud
-    Platform, virtual machine provisioning and infrastructure
-    management. I am passionate about cloud technologies,
-    automation, troubleshooting and continuous learning.
+    I am interested in cloud infrastructure, DevOps
+    engineering and modern IT operations.
+
+    My practical experience includes setting up cloud
+    accounts, creating cloud environments, provisioning
+    virtual machines and supporting infrastructure
+    requirements for technical projects.
+
+    I enjoy troubleshooting technical challenges,
+    learning new technologies and working with teams
+    to deliver reliable solutions.
   </p>
+
 </section>
 
 <section id="skills">
+
   <h2>Technical Skills</h2>
-  <div class="skills">
-    <div class="card">
+
+  <p class="section-intro">
+    Technologies and infrastructure areas I work with
+    and continue to develop.
+  </p>
+
+  <div class="grid">
+
+    <div class="panel">
       <h3>Cloud Platforms</h3>
-      <span class="skill">Google Cloud Platform</span>
-      <span class="skill">Compute Engine</span>
-      <span class="skill">Cloud IAM</span>
+      <span class="tag">Google Cloud Platform</span>
+      <span class="tag">Compute Engine</span>
+      <span class="tag">Cloud IAM</span>
     </div>
-    <div class="card">
+
+    <div class="panel">
       <h3>Infrastructure</h3>
-      <span class="skill">Virtual Machines</span>
-      <span class="skill">Environment Setup</span>
-      <span class="skill">VPC Networking</span>
+      <span class="tag">Virtual Machines</span>
+      <span class="tag">Environment Setup</span>
+      <span class="tag">VPC Networking</span>
     </div>
-    <div class="card">
+
+    <div class="panel">
       <h3>Operating Systems</h3>
-      <span class="skill">Linux</span>
-      <span class="skill">Ubuntu</span>
-      <span class="skill">SSH</span>
+      <span class="tag">Linux</span>
+      <span class="tag">Ubuntu</span>
+      <span class="tag">SSH</span>
     </div>
-    <div class="card">
+
+    <div class="panel">
       <h3>DevOps Tools</h3>
-      <span class="skill">Git</span>
-      <span class="skill">GitHub</span>
-      <span class="skill">Docker (learning)</span>
+      <span class="tag">Git</span>
+      <span class="tag">GitHub</span>
+      <span class="tag">Docker - Learning</span>
     </div>
+
   </div>
+
+</section>
+
+<section id="experience">
+
+  <h2>Professional Experience</h2>
+
+  <div class="panel">
+
+    <h3>DevOps & Cloud Infrastructure</h3>
+
+    <p class="project-label">
+      2 YEARS OF HANDS-ON PRACTICAL EXPERIENCE
+    </p>
+
+    <p>
+      Practical experience and project work involving
+      cloud infrastructure setup, virtual machine
+      configuration and DevOps-related operations.
+    </p>
+
+    <br>
+
+    <ul style="padding-left:20px;color:#a5b4c7;">
+      <li>Setting up Google Cloud Platform accounts.</li>
+      <li>Creating and configuring cloud environments.</li>
+      <li>Provisioning and managing virtual machines.</li>
+      <li>Configuring cloud resources and access permissions.</li>
+      <li>Supporting Linux server administration.</li>
+      <li>Performing basic infrastructure troubleshooting.</li>
+      <li>Supporting technical project requirements.</li>
+    </ul>
+
+  </div>
+
 </section>
 
 <section id="projects">
+
   <h2>Featured Projects</h2>
-  <div class="projects">
-    <div class="card">
-      <h3>GCP Infrastructure Setup</h3>
-      <p>Cloud environment configuration, resource management
-      and Google Cloud infrastructure setup.</p>
-    </div>
-    <div class="card">
-      <h3>Virtual Machine Deployment</h3>
-      <p>Provisioning and configuring Linux virtual machines
-      using Google Compute Engine.</p>
-    </div>
-    <div class="card">
-      <h3>Linux Server Administration</h3>
-      <p>Linux server configuration, SSH access,
-      user management and troubleshooting.</p>
-    </div>
-  </div>
-  <p class="muted" style="margin-top:20px;">
-    Project descriptions will be updated with implementation
-    details and screenshots as projects are completed.
+
+  <p class="section-intro">
+    Practical cloud and infrastructure projects.
+    Implementation details and source code will be
+    added as each project is completed.
   </p>
+
+  <div class="grid">
+
+    <div class="panel">
+      <div class="project-label">PROJECT 01 | CLOUD</div>
+      <h3>GCP Infrastructure Setup</h3>
+      <p>
+        Demonstrating Google Cloud environment setup,
+        cloud resource configuration and access management.
+      </p>
+      <br>
+      <span class="tag">GCP</span>
+      <span class="tag">Cloud IAM</span>
+    </div>
+
+    <div class="panel">
+      <div class="project-label">PROJECT 02 | COMPUTE</div>
+      <h3>Virtual Machine Deployment</h3>
+      <p>
+        Demonstrating Linux virtual machine provisioning,
+        server configuration and remote access.
+      </p>
+      <br>
+      <span class="tag">Compute Engine</span>
+      <span class="tag">Linux</span>
+    </div>
+
+    <div class="panel">
+      <div class="project-label">PROJECT 03 | SYSTEMS</div>
+      <h3>Linux Administration</h3>
+      <p>
+        Demonstrating Linux administration, user
+        management, SSH configuration and troubleshooting.
+      </p>
+      <br>
+      <span class="tag">Ubuntu</span>
+      <span class="tag">SSH</span>
+    </div>
+
+  </div>
+
 </section>
 
 <section id="contact">
-  <h2>Contact Me</h2>
+
+  <h2>Let's Connect</h2>
+
   <p class="muted">
-    I am open to DevOps Engineer, Cloud Engineer and
-    infrastructure opportunities.
+    I am interested in DevOps, Cloud Engineering and
+    IT Infrastructure opportunities. Feel free to
+    connect with me professionally.
   </p>
-  <p style="margin-top:15px;">GitHub:
-    <a href="https://github.com/Silviaui" style="color:#38bdf8;">
-      github.com/Silviaui
+
+  <div class="contact-links">
+
+    <a href="mailto:luyayi204@gmail.com">
+      Email Me
     </a>
-  </p>
-  <p>Location: Kenya</p>
-  <p>Email: Add your professional email address</p>
+
+    <a href="https://www.linkedin.com/in/silvia-luyayi/"
+       target="_blank" rel="noopener noreferrer">
+      LinkedIn
+    </a>
+
+    <a href="https://github.com/Silviaui"
+       target="_blank" rel="noopener noreferrer">
+      GitHub
+    </a>
+
+  </div>
+
 </section>
 
 <footer>
-  <p>© 2026 Silvia Lisuza | DevOps Engineer Portfolio</p>
+  <p>
+    © 2026 Silvia Luyayi | DevOps Engineer Portfolio
+  </p>
+  <p>Built with HTML and CSS | Hosted on GitHub Pages</p>
 </footer>
 
 </body>
