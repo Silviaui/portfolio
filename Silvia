@@ -1,0 +1,206 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Silvia Lisuza - DevOps Engineer specializing in Google Cloud Platform, Linux and cloud infrastructure.">
+  <title>Silvia Lisuza | DevOps Engineer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111827;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo { color: #38bdf8; font-size: 22px; font-weight: bold; }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    nav a:hover { color: #38bdf8; }
+    section { padding: 75px 10%; }
+    .hero {
+      min-height: 480px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: linear-gradient(120deg, #111827, #172554);
+    }
+    .hero h1 { font-size: clamp(36px, 6vw, 58px); margin: 12px 0; }
+    .hero h1 span { color: #38bdf8; }
+    .tag { color: #38bdf8; font-weight: bold; }
+    .hero p { max-width: 650px; color: #cbd5e1; }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 23px;
+      background: #0284c7;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      width: fit-content;
+    }
+    h2 { color: #38bdf8; margin-bottom: 25px; font-size: 30px; }
+    .muted { color: #cbd5e1; max-width: 800px; }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #172033;
+      border: 1px solid #26364d;
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .card h3 { color: #7dd3fc; margin-bottom: 10px; }
+    .card p { color: #cbd5e1; font-size: 14px; }
+    .skill {
+      display: inline-block;
+      background: #1e293b;
+      color: #bae6fd;
+      padding: 8px 13px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #111827;
+      color: #94a3b8;
+    }
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Silvia Lisuza.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="tag">CLOUD • DEVOPS • INFRASTRUCTURE</p>
+  <h1>Hello, I'm <span>Silvia Lisuza</span></h1>
+  <h3>DevOps Engineer | Google Cloud Platform</h3>
+  <p>
+    I work with cloud infrastructure, Google Cloud Platform,
+    virtual machines, Linux administration and cloud environment
+    configuration. I enjoy building reliable and scalable
+    technology solutions.
+  </p>
+  <a href="#projects" class="btn">Explore My Projects</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="muted">
+    I am a DevOps and Cloud Infrastructure enthusiast with
+    practical experience in cloud environment setup, Google Cloud
+    Platform, virtual machine provisioning and infrastructure
+    management. I am passionate about cloud technologies,
+    automation, troubleshooting and continuous learning.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <div class="card">
+      <h3>Cloud Platforms</h3>
+      <span class="skill">Google Cloud Platform</span>
+      <span class="skill">Compute Engine</span>
+      <span class="skill">Cloud IAM</span>
+    </div>
+    <div class="card">
+      <h3>Infrastructure</h3>
+      <span class="skill">Virtual Machines</span>
+      <span class="skill">Environment Setup</span>
+      <span class="skill">VPC Networking</span>
+    </div>
+    <div class="card">
+      <h3>Operating Systems</h3>
+      <span class="skill">Linux</span>
+      <span class="skill">Ubuntu</span>
+      <span class="skill">SSH</span>
+    </div>
+    <div class="card">
+      <h3>DevOps Tools</h3>
+      <span class="skill">Git</span>
+      <span class="skill">GitHub</span>
+      <span class="skill">Docker (learning)</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>GCP Infrastructure Setup</h3>
+      <p>Cloud environment configuration, resource management
+      and Google Cloud infrastructure setup.</p>
+    </div>
+    <div class="card">
+      <h3>Virtual Machine Deployment</h3>
+      <p>Provisioning and configuring Linux virtual machines
+      using Google Compute Engine.</p>
+    </div>
+    <div class="card">
+      <h3>Linux Server Administration</h3>
+      <p>Linux server configuration, SSH access,
+      user management and troubleshooting.</p>
+    </div>
+  </div>
+  <p class="muted" style="margin-top:20px;">
+    Project descriptions will be updated with implementation
+    details and screenshots as projects are completed.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p class="muted">
+    I am open to DevOps Engineer, Cloud Engineer and
+    infrastructure opportunities.
+  </p>
+  <p style="margin-top:15px;">GitHub:
+    <a href="https://github.com/Silviaui" style="color:#38bdf8;">
+      github.com/Silviaui
+    </a>
+  </p>
+  <p>Location: Kenya</p>
+  <p>Email: Add your professional email address</p>
+</section>
+
+<footer>
+  <p>© 2026 Silvia Lisuza | DevOps Engineer Portfolio</p>
+</footer>
+
+</body>
+</html>
